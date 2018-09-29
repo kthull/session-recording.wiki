@@ -1,0 +1,5 @@
+## PVR setup
+For first time setup, discard all but the PVR and the HDMI cable. Visit the [Hauppauge firmware page](http://www.hauppauge.com/site/support/support_hdpvr_rocket.html) and download the latest onto a thumb drive. Follow the instructions in the section for Upgrade the Rocket firmware from a USB thumb drive. After updating the firmware, also follow the instructions for turning HDCP detection off. Adjust the recording gain with the panel on the top of the device: tap the unlock icon and then slide down the green audio level indicator to about half way, then tap the unlock icon again to lock it.
+
+## Voice Recorder setup
+For first time setup, plug in unit and insert SD card. Set the recording type to 2-channel by turning the dial on the top of the unit to point to “2ch”. On the side of the unit, set the Mic Gain dial to 7. Via the menus, format the SD card, set the recording input to MP3 192kbps, and the Auto Gain to Meeting. Power down manually to save the settings for future use. 
