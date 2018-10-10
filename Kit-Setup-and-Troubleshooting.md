@@ -135,9 +135,9 @@ Not all dongles/hubs work well with this setup. Generally let the presenter try 
 
 ### Audio issues
 * Audio feedback
-** Mute projector audio
-** Contact venue A/V support
+  1. Mute projector audio
+  2. Contact venue A/V support
 * Presenter wishes to play laptop audio through projector
-** set audio output to hdmi and test
-** bypass and play at max volume from laptop
+  1. Set audio output to HDMI and test
+  2. Bypass and play at max volume from laptop
 
