@@ -50,7 +50,8 @@ First loosely position the components and be sure the cables will reach comforta
 * Wait a minute or two for potential flicker
 * Tape instructions to the podium/table near (but out of the way of) where the presenter laptop will go
 * Add contact and phone number at bottom of sheet
-* Disconnect the test laptop and start the Zoom audio recording
+* Disconnect the test laptop
+* Start the Zoom audio recording and enable the Hold function by sliding the power switch up (to prevent accidental stopping of the audio backup)
 
 ## Throughout the Event
 * Wake podiums after lunch or long breaks
