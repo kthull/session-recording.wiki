@@ -1,5 +1,5 @@
 ## Hauppauge HD PVR Rocket
-* [Amazon link](https://www.amazon.com/hz/wishlist/ls/3LYB2AEXU3CC0)
+* [Amazon link](https://www.amazon.com/dp/B00GEBVEI6)
 * [User manual](https://s3.amazonaws.com/hauppauge/manuals/rocket_qi_eng.pdf)
 * [Product info](http://www.hauppauge.com/pages/products/data_hdpvr-rocket.html)
 
