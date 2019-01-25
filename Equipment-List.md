@@ -9,7 +9,7 @@
 * [Product info](https://www.zoom-na.com/products/field-video-recording/field-recording/zoom-h2n-handy-recorder)
 
 ## Primary dongles / cables / power
-* [HDMI to VGA out to projector](https://www.amazon.com/dp/B00G9UWP94) (not needed for HDMI projectors)
+* [HDMI to VGA out to projector](https://www.amazon.com/dp/B07F3VSR3V) (not needed for HDMI projectors)
 * HDMI cable from laptop to PVR (included with PVR)
 * PVR USB power cable (included with PVR)
 * [USB cable for Zoom power](https://www.amazon.com/dp/B00NH11N5A)
