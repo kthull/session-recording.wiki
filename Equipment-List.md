@@ -20,7 +20,7 @@
 
 ## Media (two per kit for swapping media)
 * [(2) USB thumb drive for PVR](https://smile.amazon.com/dp/B00DYQYITG)
-* [(2) SD card for Zoom](https://smile.amazon.com/dp/B0143RTB1E)
+* [(2) SD card for Zoom](https://smile.amazon.com/dp/B0143RTB1E) (32GB max for compatibility with Zoom H2n)
 
 ## Alternate cables/dongles
 * [HDMI to mini display port cable](https://smile.amazon.com/gp/product/B0134V29UA)
