@@ -1,4 +1,4 @@
-If all else fails, bypass the recording kit.
+## If all else fails, bypass the recording kit.
 
 ### Status lights:
 * Blinking Blue - No Video
@@ -17,6 +17,7 @@ If all else fails, bypass the recording kit.
 * Power cycle PVR
 * Verify connection to projector is solid
 * Try another laptop
+* Is the presenter using a USB wireless clicker? (these have interfered on occasion)
 
 ### Strange hue on projected image
 * Change resolution to 720p (in some cases 1080p actually helped)
