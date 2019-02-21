@@ -19,7 +19,7 @@
 * [(2) Rechargeable AA batteries for H2n](https://smile.amazon.com/Panasonic-BK-3MCCA8BA-eneloop-Pre-Charged-Rechargeable/dp/B00JHKSN5I)
 
 ## Media (two per kit for swapping media)
-* [(2) USB thumb drive for PVR](https://smile.amazon.com/dp/B00DYQYITG)
+* [(2) USB thumb drive for PVR](https://smile.amazon.com/dp/B00DYQYITG) _alternatively use [USB A to C drive] (https:smile.amazon.com/gp/product/B010HWCEHM) for newer MacBooks_
 * [(2) SD card for Zoom](https://smile.amazon.com/dp/B0143RTB1E) (32GB max for compatibility with Zoom H2n)
 
 ## Alternate cables/dongles
