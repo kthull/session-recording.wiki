@@ -13,7 +13,7 @@
 * HDMI cable from laptop to PVR (included with PVR)
 * PVR USB power cable (included with PVR)
 * [USB cable for Zoom power](https://smile.amazon.com/dp/B00NH11N5A)
-* [(2) 1v/5a USB plug](https://smile.amazon.com/dp/B01LXHC6BJ) (these are for US/Canada)
+* [(2) 1v/5a USB plug](https://smile.amazon.com/dp/B07RZ4765V) (these are for US/Canada)
 * [3.5mm audio cable](https://smile.amazon.com/dp/B00NO73MUQ)
 * [Mini Display Port to HDMI dongle](https://smile.amazon.com/dp/B00DRK2ZIK)
 * [(2) Rechargeable AA batteries for H2n](https://smile.amazon.com/Panasonic-BK-3MCCA8BA-eneloop-Pre-Charged-Rechargeable/dp/B00JHKSN5I)
