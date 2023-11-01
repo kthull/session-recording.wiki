@@ -18,6 +18,7 @@
 * Verify connection to projector is solid
 * Try another laptop
 * Is the presenter using a USB wireless clicker? (these have interfered on occasion)
+* _Connecting to TV?_ Try toggling the DRM detection by pressing the red button until the perimeter light flashes red. Note: if this does not work, repeat the process.
 
 ### Strange hue on projected image
 * Change resolution to 720p (in some cases 1080p actually helped)
