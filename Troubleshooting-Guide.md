@@ -10,6 +10,7 @@
 ### No projected image (after waiting up to 60 seconds for handshake)
 * Try a different port from the laptop, if available
 * Try direct HDMI from the laptop, if available
+* **Try toggling the DRM detection by pressing the red button until the perimeter light flashes red. Note: if this does not work, repeat the process.**
 * Test connection by bypassing PVR, then reconnect PVR if successful
 * Try a different dongle, if possible
 * Try an alternate cable to eliminate the dongle
@@ -18,7 +19,6 @@
 * Verify connection to projector is solid
 * Try another laptop
 * Is the presenter using a USB wireless clicker? (these have interfered on occasion)
-* _Connecting to TV?_ Try toggling the DRM detection by pressing the red button until the perimeter light flashes red. Note: if this does not work, repeat the process.
 
 ### Strange hue on projected image
 * Change resolution to 720p (in some cases 1080p actually helped)
