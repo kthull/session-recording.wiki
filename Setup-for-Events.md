@@ -11,11 +11,11 @@ Also worth noting are events that start with a keynote. This generally means onl
 * Voice recorder mini-USB to USB cable with 5V 1A USB power supply
 * Audio cable
 * HDMI cable (laptop to PVR)
-* Mini display port to HDMI dongle (laptop to PVR)
-* HDMI to VGA dongle (PVR to projector)
-* Zip ties (if needed to secure dongle to projector cable)
-* 8gb USB drive (PVR)
-* 16gb flash drive (voice recorder)
+* Mini display port to HDMI dongle (laptop to PVR, attached to HDMI cable)
+* USB-C to HDMI dongle (laptop to PVR, attached to HDMI cable)
+* USB thumb drive (PVR)
+* SD card (voice recorder)
+* HDMI to VGA dongle with zip ties, on request
 
 ### Alternate Cables/Dongles
 * USB-c to HDMI cable
@@ -39,7 +39,7 @@ First loosely position the components and be sure the cables will reach comforta
 * Connect the Zoom (line out) to the PVR audio port (tape down cable, if needed)
 * Connect the PVR to the projector (HDMI out)
 * VGA projector: use the HDMI to VGA dongle; if unable to screw the dongle to the projector VGA cable, use the zip ties and/or gaffers tape
-* HDMI projector: plug in directly and store the HDMI to VGA dongle and zip ties
+* HDMI projector: plug in directly and store the HDMI to VGA dongle and zip ties, if included in the kit
 * Connect the PVR to the test laptop (tape down cable near PVR, if needed)
 * Plug HDMI cable into PVR (HDMI in) and lead the laptop end to where the presenter laptop will go. Connect the HDMI to mini display port dongle, so presenters will have it, if needed
 * Connect the Zoom to power and turn it on
@@ -85,4 +85,4 @@ First loosely position the components and be sure the cables will reach comforta
 ### End of Event
 * Collect and copy final media, taking care not to mix with already copied media
 * Recoil cable bundles and repack shipping case
-* Return case via FedEx (seal with zip ties just before handing to FedEx agent)
+* Return case via FedEx with included return shipping label (ask FedEx agent to zip tie the case)
